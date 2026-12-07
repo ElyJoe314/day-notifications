@@ -1,7 +1,6 @@
 name: School Day Notification
 
 on:
-  on:
   schedule:
     - cron: "30 14 * * *"   # 7:30 AM PDT
     - cron: "30 15 * * *"   # 7:30 AM PST
